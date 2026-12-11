@@ -1,11 +1,13 @@
 {
- "name": "Bodyweight 8 Tuần",
- "short_name": "BW8",
+ "name": "Workout",
+ "short_name": "Workout",
+ "description": "Lộ trình tập tại nhà không dụng cụ 8 tuần",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#EDF0EC",
- "theme_color": "#2E6A4E",
+ "orientation": "portrait",
+ "background_color": "#627366",
+ "theme_color": "#627366",
  "lang": "vi",
  "icons": [
   {
